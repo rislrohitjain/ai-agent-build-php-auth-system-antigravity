@@ -1,0 +1,11 @@
+# Web Server Logs
+*.log
+errors.log
+bugs.log
+
+# Uploaded User Avatars
+uploads/*
+!uploads/default.svg
+
+# Testing Artifacts
+cookie.txt

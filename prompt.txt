@@ -1,0 +1,9 @@
+The Master Orchestration Command
+@ba: Review the project folder and define the User Stories for a Core PHP login system where User ID 1 is Admin.
+@dba: Once @ba is done, create the MySQL schema in /database/schema.sql using PDO standards.
+@api: Design a JSON auth endpoint spec based on the @dba schema.
+@dev: Build db.php, login.php, and profile.php using Core PHP, following @ba's logic and @dba's schema.
+@designer: Apply Bootstrap 5 styling to all generated PHP files, ensuring a "Gold" badge for Admin users.
+@security: Perform a vulnerability scan on the @dev's code for SQLi and XSS.
+@tester: Open the internal browser, test the login flow, and verify that only User ID 1 can see Admin links.
+@monitoring: Watch the PHP error logs and alert the @dev if any 500 errors occur during this process.

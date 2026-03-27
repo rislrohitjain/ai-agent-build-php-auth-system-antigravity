@@ -1,0 +1,33 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Auth API based on @dba schema",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/login.php": {
+      "post": {
+        "summary": "Authenticate a user",
+        "description": "Standard PHP form login",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "username": { "type": "string" },
+                  "password": { "type": "string" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "302": { "description": "Successful login redirects to profile.php" },
+          "200": { "description": "Invalid credentials returns the form with an error message" }
+        }
+      }
+    }
+  }
+}
