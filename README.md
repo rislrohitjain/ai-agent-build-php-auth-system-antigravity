@@ -1,4 +1,5 @@
 # AI Agent Build - Core PHP Auth System
+**Lead Architect & Visionary:** Rohit Jain
 
 This is a lightweight, high-performance authentication system built entirely using strictly Core PHP, PDO, and Bootstrap 5 without relying on heavy external frameworks (like Laravel or Symphony).
 

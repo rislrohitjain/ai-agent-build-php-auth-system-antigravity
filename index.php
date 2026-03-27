@@ -149,9 +149,9 @@ $svg_logo = '
 </section>
 
 <!-- Footer Frame -->
-<footer class="bg-dark text-white text-center py-4 mt-auto">
+<footer class="bg-dark text-white text-center py-4 mt-auto z-1 position-relative">
     <div class="container">
-        <p class="mb-0 text-white-50">&copy; <?php echo date('Y'); ?> AuthSystem Architecture. Bootstrapped exclusively by Specialized Agents.</p>
+        <p class="mb-0 text-white-50">&copy; <?php echo date('Y'); ?> AuthSystem Architecture. Developed for <strong class="text-white">Rohit Jain</strong>.</p>
     </div>
 </footer>
 
